@@ -1893,6 +1893,17 @@ footer .footer-links {
 .related-links{display:flex;flex-wrap:wrap;gap:var(--space-2);margin-top:var(--space-3)}
 .related-links a{background:var(--accent-subtle);color:var(--accent-text);padding:var(--space-2) var(--space-3);border-radius:var(--radius);font-size:.875rem;font-weight:500;text-decoration:none;transition:all .2s}
 
+/* ── Service CTA (reusable cross-promo banner, e.g. Philippine document translation) ── */
+.service-cta{display:flex;flex-wrap:wrap;align-items:center;gap:var(--space-3);margin-top:var(--space-6);padding:var(--space-4) var(--space-5);background:var(--accent-subtle);border:1px solid var(--accent-subtle);border-radius:var(--radius-lg)}
+.service-cta-icon{font-size:1.5rem;line-height:1}
+.service-cta-body{flex:1 1 220px;min-width:0}
+.service-cta-title{margin:0 0 2px;font-size:.95rem;font-weight:600;letter-spacing:-0.01em;color:var(--text-primary)}
+.service-cta-desc{margin:0;font-size:.8rem;line-height:1.5;color:var(--text-secondary)}
+.service-cta-link{display:inline-flex;align-items:center;gap:6px;padding:var(--space-2) var(--space-4);border-radius:var(--radius-full);background:var(--accent);color:#fff;font-size:.82rem;font-weight:600;text-decoration:none;white-space:nowrap;transition:background var(--duration-fast) var(--ease-smooth),transform var(--duration-fast) var(--ease-smooth)}
+.service-cta-link:hover{background:var(--accent-text);transform:translateY(-1px)}
+.service-cta-link:after{content:"→"}
+@media(max-width:480px){.service-cta{align-items:flex-start}.service-cta-link{width:100%;justify-content:center}}
+
 /* ── Feedback Form (Compact) ── */
 .section-feedback{margin-top:var(--space-8);padding:var(--space-5);background:var(--bg-subtle);border-radius:var(--radius-lg);border:1px solid var(--border-subtle)}
 .section-feedback .fb-header{display:flex;align-items:center;gap:var(--space-2);margin-bottom:var(--space-3);font-size:.85rem;font-weight:600;color:var(--text-secondary)}

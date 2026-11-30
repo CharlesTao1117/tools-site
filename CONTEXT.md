@@ -38,6 +38,7 @@ Audience: AI agents working in this repo. Use these terms exactly as defined; wh
 - **EXAM-AI**: 易考通（前身 備考通）專案 lane，Nursing 產品的開發代號。
 - **TOOL-WEBSITE**: 工具站 lane。
 - **trust pages**: `about/`、`contact/`、`privacy-policy/`、`terms/` 四頁，AdSense 審查用的信任頁面組合。
+- **Service CTA（跨推廣橫幅）**: `common/premium.css` 的 `.service-cta` 元件 — 在工具頁推廣付費服務（現僅 Philippine Translation）的可重用橫幅。只使用 per-page 變數（`--accent`/`--accent-subtle`/`--accent-text`），不新增顏色變數。
 - **P0/P1/P2**: Kanban 優先級。P0 = 阻塞上線或收入的。
 - **review.html**: `nursing/review.html`，錯題複習頁（SM-2 間隔重複 + 錯因圖表）。
 - **high-yield.html**: 高頻考點頁。
