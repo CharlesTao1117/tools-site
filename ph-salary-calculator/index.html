@@ -260,7 +260,7 @@ function whtMonthly(t) {
 function update() {
   var s = parseFloat(salaryInput.value);
 
-  if (isNaN(s) || s < 0) {
+  if (isNaN(s) || s <= 0) {
     ['valNet','valWht','valSss','valPh','valPag','valTotal'].forEach(function(id) {
       document.getElementById(id).textContent = '—';
     });
